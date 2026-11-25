@@ -5,20 +5,20 @@
 class Mokapi < Formula
   desc "Your API Mocking Tool for Agile Development using Go and Javascript - https://mokapi.io"
   homepage "https://mokapi.io"
-  version "0.60.0"
+  version "0.61.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/marle3003/mokapi/releases/download/v0.60.0/mokapi_v0.60.0_darwin_amd64.tar.gz"
-      sha256 "d8df45d308e0fc0722478c7f0cb109f4281ea6774e92680c548f27c0ad114ee9"
+      url "https://github.com/marle3003/mokapi/releases/download/v0.61.0/mokapi_v0.61.0_darwin_amd64.tar.gz"
+      sha256 "a394ae4cbd4f8ae3ed1cc8caa80a6a3f9bfa30c0dbf78d195f8a77e27dba3346"
 
       define_method(:install) do
         bin.install "mokapi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/marle3003/mokapi/releases/download/v0.60.0/mokapi_v0.60.0_darwin_arm64.tar.gz"
-      sha256 "0c91ad6b48552324cc3e0b19b7df9681c56be4c5ec9a0597a693fcd4da54c265"
+      url "https://github.com/marle3003/mokapi/releases/download/v0.61.0/mokapi_v0.61.0_darwin_arm64.tar.gz"
+      sha256 "60b6d5b5eec79848a7e741922296a77bd602aad9cc85116e73d7464d480819b4"
 
       define_method(:install) do
         bin.install "mokapi"
@@ -28,15 +28,15 @@ class Mokapi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/marle3003/mokapi/releases/download/v0.60.0/mokapi_v0.60.0_linux_amd64.tar.gz"
-      sha256 "42aa92505e4a1e4788c6297e1c1d26b1911a6bf9055a84f19ebfa86720365cb6"
+      url "https://github.com/marle3003/mokapi/releases/download/v0.61.0/mokapi_v0.61.0_linux_amd64.tar.gz"
+      sha256 "6bf11fc65a3e6df791fe8cf8163d34ab4fc8ea8cbd509089a8b37bba65831ca6"
       define_method(:install) do
         bin.install "mokapi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/marle3003/mokapi/releases/download/v0.60.0/mokapi_v0.60.0_linux_arm64.tar.gz"
-      sha256 "7057c0711492d721a8209d7e1dd1e93cade40836be3a9855da2cdb490eb99604"
+      url "https://github.com/marle3003/mokapi/releases/download/v0.61.0/mokapi_v0.61.0_linux_arm64.tar.gz"
+      sha256 "9620bd472ca259e6ef8b734701c5d1cd1964aacba817f0460537726c1ed0e0b9"
       define_method(:install) do
         bin.install "mokapi"
       end
